@@ -1,0 +1,16 @@
+{
+    "prefix": ".",
+    "token": "",
+    "mongodb": "",
+    "version": "v1.0",
+	"bot_name": "JoinManager+",
+	"bot_id": "988137460091482233",
+	"theme": {
+		"color": "#Ff005a"
+	},
+	"links": {
+		"support_server": "https://discord.gg/cATXzjd66H",
+		"bot_invite": "https://discord.com/api/oauth2/authorize?client_id=988137460091482233&permissions=8&scope=applications.commands%20bot",
+		"vote_url": "https://top.gg/bot/988137460091482233"
+	}
+}

@@ -1,0 +1,28 @@
+<%- include('parts/meta') %>
+<meta name="description" content="Hızlı, Ayarlanabilir Discord'un En İyi Botu JoinManager+" />
+<title>JoinManager+ | Komutlar</title>
+</head>
+<body>
+<%- include('parts/head') %>
+
+<center>
+<h1 style="font-weight: bold; color: var(--font-color); font-size: 27px; padding: 25px 0 20px 0;"><span style="border-bottom: 2.5px solid var(--page-color);">JoinManager+'ın Komutları</span></h1>
+
+<input type="text" id="searchCommands" onkeyup="searchCmd()" placeholder="Komut Ara..." title="Type a command name">
+</center>
+
+<table id="cmdTable">
+  <tr class="header">
+    <th style="width:23%;">Komut Adı</th>
+    <th style="width:68%;">Komut Açıklaması</th>
+  </tr>
+ <% cmd.forEach((x)=> { %>
+  <tr>
+    <td><%= x.command %></td>
+    <td><%= x.description %></td>
+  </tr>
+	<% }) %>
+</table>
+<br><br><br><br><br>
+<%- include('parts/footer') %>
+</body>
